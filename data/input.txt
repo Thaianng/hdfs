@@ -1,0 +1,15 @@
+Hello World Hadoop MapReduce
+This is a sample text file for WordCount
+Hadoop is a framework for distributed storage and processing
+MapReduce is a programming model for processing large datasets
+Word count is a classic example of MapReduce
+Hello Hadoop Hello MapReduce
+Big Data processing with Hadoop ecosystem
+HDFS provides reliable distributed file storage
+YARN manages cluster resources efficiently
+This example demonstrates WordCount on HDFS cluster
+Hadoop Hadoop Hadoop is powerful
+MapReduce MapReduce for data processing
+Distributed computing is the future
+Big Data analytics with Hadoop
+Hello World from HDFS cluster
